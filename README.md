@@ -1,6 +1,6 @@
 # Python Ray Tracer
 
-A basic ray tracer written from scratch in Python with NumPy. It renders a 3D scene of two spheres on a plane and saves the image to `raytraced_scene.png`.
+A basic ray tracer in Python with NumPy, built on course sample code and extended into a complete renderer. It renders a 3D scene of two spheres on a plane and saves the image to `raytraced_scene.png`.
 
 ![Rendered scene](raytraced_scene.png)
 
